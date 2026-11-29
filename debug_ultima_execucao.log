@@ -20,10 +20,10 @@
 [markets] sp500: 7297.490234375 (2026-11-27) — OK
 [markets] nasdaq: 24129.5 (2026-11-27) — OK
 [markets] dow_jones: 50774.94140625 (2026-11-27) — OK
-[markets] ouro: 3639.60009765625 (2026-11-27) — OK
+[markets] ouro: 3668.5 (2026-11-27) — OK
 [markets] petroleo: 83.08000183105469 (2026-11-27) — OK
 [markets] vix: 23.809999465942383 (2026-11-27) — OK
-[markets] bitcoin: US$ 59363 — OK
+[markets] bitcoin: US$ 60335 — OK
 [risk] indicadores manuais (risco-país, rating, projeções) carregados no cache.
 [telecom.sector] dados do setor de provedores carregados no cache.
 [markets] nenhum símbolo respondeu (['BRIT3.SA']) — último erro: HTTPError: HTTP Error 404: Not Found
@@ -50,4 +50,4 @@
 [telecom.ranking] ameaça Starlink por estado calculada.
 [telecom.ranking] evolução mensal de RO (jan-jun/2026) carregada no cache.
 [atualizar_tudo] ciclo concluído. 0 alerta(s) ativo(s).
-[export_estatico] snapshot gerado em 28/11/2026 17:55 — index.html + css/ + js/ + images/ na raiz do projeto.
+[export_estatico] snapshot gerado em 29/11/2026 18:27 — index.html + css/ + js/ + images/ na raiz do projeto.
