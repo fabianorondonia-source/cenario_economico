@@ -3,8 +3,8 @@
 [bcb] selic_meta: 13.75 (2026-12-09) — OK
 [bcb] ipca_mensal: 0.14 (2026-10-01) — OK
 [bcb] igpm_mensal: 1.24 (2026-11-01) — OK
-[bcb] dolar_ptax: 5.5912 (2026-12-02) — OK
-[bcb] euro_ptax: 6.0698 (2026-12-02) — OK
+[bcb] dolar_ptax: 5.6934 (2026-12-04) — OK
+[bcb] euro_ptax: 6.1728 (2026-12-04) — OK
 [bcb] desemprego: 5.1 (2026-10-01) — OK
 [bcb] divida_bruta_pib: 75.55 (2025-03-01) — OK
 [bcb] resultado_primario: 0.11 (2025-03-01) — OK
@@ -13,23 +13,24 @@
 [bcb] spread_bancario: 22.15 (2026-10-01) — OK
 [bcb] taxa_media_credito: 32.93 (2026-10-01) — OK
 [bcb] inadimplencia: 5.1 (2026-10-01) — OK
+[bcb] ipca_12m: 4.63% — OK
 [economy.agro] soja_saca: 144.17 R$/saca (60kg)
 [economy.agro] boi_gordo_arroba_mt: 311.52 R$/arroba (Mato Grosso)
-[markets] ibovespa: 172625.0 (2026-12-02) — OK
-[markets] sp500: 7401.259765625 (2026-12-02) — OK
-[markets] nasdaq: 24689.009765625 (2026-12-02) — OK
-[markets] dow_jones: 51257.3203125 (2026-12-02) — OK
-[markets] ouro: 3758.5 (2026-12-03) — OK
-[markets] petroleo: 85.62999725341797 (2026-12-03) — OK
-[markets] vix: 20.799999237060547 (2026-12-03) — OK
-[markets] bitcoin: US$ 51712 — OK
+[markets] ibovespa: 171231.703125 (2026-12-04) — OK
+[markets] sp500: 7299.97021484375 (2026-12-04) — OK
+[markets] nasdaq: 24201.625 (2026-12-04) — OK
+[markets] dow_jones: 50874.78125 (2026-12-04) — OK
+[markets] ouro: 3783.699951171875 (2026-12-04) — OK
+[markets] petroleo: 83.0 (2026-12-04) — OK
+[markets] vix: 20.84000015258789 (2026-12-04) — OK
+[markets] bitcoin: US$ 49591 — OK
 [risk] indicadores manuais (risco-país, rating, projeções) carregados no cache.
 [telecom.sector] dados do setor de provedores carregados no cache.
 [markets] nenhum símbolo respondeu (['BRIT3.SA']) — último erro: HTTPError: HTTP Error 404: Not Found
 [telecom.players] Brisanet: perfil curado (capital fechado)
-[telecom.players] Unifique: cotação 6.900000095367432
-[telecom.players] American Tower: cotação 182.88999938964844
-[telecom.players] IHS Holding: cotação 8.449999809265137
+[telecom.players] Unifique: cotação 6.909999847412109
+[telecom.players] American Tower: cotação 185.8699951171875
+[telecom.players] IHS Holding: cotação 8.454999923706055
 [telecom.players] Desktop: perfil curado (capital fechado)
 [telecom.players] Vero: perfil curado (capital fechado)
 [telecom.players] Ligga: perfil curado (capital fechado)
@@ -49,4 +50,4 @@
 [telecom.ranking] ameaça Starlink por estado calculada.
 [telecom.ranking] evolução mensal de RO (jan-jun/2026) carregada no cache.
 [atualizar_tudo] ciclo concluído. 0 alerta(s) ativo(s).
-[export_estatico] snapshot gerado em 03/12/2026 12:14 — index.html + css/ + js/ + images/ na raiz do projeto.
+[export_estatico] snapshot gerado em 04/12/2026 18:39 — index.html + css/ + js/ + images/ na raiz do projeto.
