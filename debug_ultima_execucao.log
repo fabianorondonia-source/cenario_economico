@@ -1,34 +1,34 @@
 [export_estatico] atualizando indicadores antes de exportar...
 [atualizar_tudo] iniciando ciclo de atualização...
 [bcb] selic_meta: 13.75 (2027-01-27) — OK
-[bcb] ipca_mensal: 0.14 (2026-10-01) — OK
+[bcb] ipca_mensal: 0.36 (2026-11-01) — OK
 [bcb] igpm_mensal: 1.24 (2026-11-01) — OK
-[bcb] dolar_ptax: 5.7407 (2026-12-11) — OK
-[bcb] euro_ptax: 6.1919 (2026-12-11) — OK
-[bcb] desemprego: 5.1 (2026-10-01) — OK
-[bcb] divida_bruta_pib: 75.55 (2025-03-01) — OK
-[bcb] resultado_primario: 0.11 (2025-03-01) — OK
-[bcb] producao_industrial: 109.9 (2026-10-01) — OK
-[bcb] vendas_varejo: 110.6 (2026-10-01) — OK
-[bcb] spread_bancario: 22.15 (2026-10-01) — OK
-[bcb] taxa_media_credito: 32.93 (2026-10-01) — OK
-[bcb] inadimplencia: 5.1 (2026-10-01) — OK
-[bcb] ipca_12m: 4.82% — OK
+[bcb] dolar_ptax: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] euro_ptax: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] desemprego: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] divida_bruta_pib: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] resultado_primario: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] producao_industrial: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] vendas_varejo: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] spread_bancario: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] taxa_media_credito: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] inadimplencia: falhou (HTTPError: HTTP Error 503: Service Unavailable). Mantendo cache anterior.
+[bcb] ipca_12m: falhou (HTTPError: HTTP Error 503: Service Unavailable).
 [economy.agro] soja_saca: 144.17 R$/saca (60kg)
 [economy.agro] boi_gordo_arroba_mt: 311.52 R$/arroba (Mato Grosso)
 [markets] ibovespa: 165174.0 (2026-12-11) — OK
 [markets] sp500: 7066.169921875 (2026-12-11) — OK
 [markets] nasdaq: 23587.9609375 (2026-12-11) — OK
 [markets] dow_jones: 48993.87890625 (2026-12-11) — OK
-[markets] ouro: 3753.39990234375 (2026-12-11) — OK
-[markets] petroleo: 76.94999694824219 (2026-12-11) — OK
+[markets] ouro: 3743.699951171875 (2026-12-11) — OK
+[markets] petroleo: 77.19999694824219 (2026-12-11) — OK
 [markets] vix: 23.25 (2026-12-11) — OK
-[markets] bitcoin: US$ 47411 — OK
+[markets] bitcoin: US$ 47804 — OK
 [risk] indicadores manuais (risco-país, rating, projeções) carregados no cache.
 [telecom.sector] dados do setor de provedores carregados no cache.
 [markets] nenhum símbolo respondeu (['BRIT3.SA']) — último erro: HTTPError: HTTP Error 404: Not Found
 [telecom.players] Brisanet: perfil curado (capital fechado)
-[telecom.players] Unifique: cotação 7.0
+[telecom.players] Unifique: cotação 7.019999980926514
 [telecom.players] American Tower: cotação 189.1999969482422
 [telecom.players] IHS Holding: cotação 8.5
 [telecom.players] Desktop: perfil curado (capital fechado)
@@ -50,4 +50,4 @@
 [telecom.ranking] ameaça Starlink por estado calculada.
 [telecom.ranking] evolução mensal de RO (jan-jun/2026) carregada no cache.
 [atualizar_tudo] ciclo concluído. 0 alerta(s) ativo(s).
-[export_estatico] snapshot gerado em 12/12/2026 03:00 — index.html + css/ + js/ + images/ na raiz do projeto.
+[export_estatico] snapshot gerado em 13/12/2026 01:46 — index.html + css/ + js/ + images/ na raiz do projeto.
